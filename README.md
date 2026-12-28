@@ -1,0 +1,1 @@
+# godot-local-ai-plugin
